@@ -1,0 +1,3 @@
+[submodule "banking-demo"]
+	path = banking-demo
+	url = https://github.com/chrisgroks/splunk-banking-demo.git
